@@ -1,0 +1,10 @@
+{
+  "name": "bioladen-haendler-extractor",
+  "title": "Bioladen.de Händler-Extractor",
+  "description": "Iteriert deutsche PLZ (5-stellig) mit Radius 50 km, sucht Händler auf bioladen.de, dedupliziert und exportiert Daten.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "defaultRunOptions": {
+    "build": "latest"
+  }
+}
